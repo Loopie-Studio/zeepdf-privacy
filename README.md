@@ -1,5 +1,6 @@
 # ZEE PDF privacy policy
 
-Privacy policy for the ZEE PDF Android app by Loopie Studio.
+Privacy policies for the ZEE PDF apps by Loopie Studio.
 
-Published at https://loopie-studio.github.io/zeepdf-privacy/
+- Android: https://loopie-studio.github.io/zeepdf-privacy/
+- iPhone: https://loopie-studio.github.io/zeepdf-privacy/iphone.html
